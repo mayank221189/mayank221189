@@ -1,16 +1,169 @@
-## Hi there 👋
+<p align="center"><img src="assets/header.svg" alt="Mayank Patel — Digital Engineering Lead" width="100%" /></p>
+<p align="center"><img src="https://github.com/mayank221189.png?size=160" width="110" alt="Profile photo" /></p>
+<p align="center"><a href="https://github.com/mayank221189">GitHub</a> · <a href="mailto:mayank221189@outlook.com">Email</a> · GitHub Copilot Certified</p>
 
-<!--
-**mayank221189/mayank221189** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 01 / Engineering brief
 
-Here are some ideas to get you started:
+I build and modernize enterprise web applications, with 11+ years of experience across frontend, backend and cloud development. My work includes reusable component architecture, CMS integrations, serverless APIs and technical leadership. I also develop custom GitHub Copilot skills to help engineers generate consistent boilerplate code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><img src="assets/architecture.svg" width="100%" alt="Conceptual engineering capability map" /></p>
+
+## 02 / Engineering impact
+
+<img src="assets/impact.svg" width="100%" alt="11+ years; 50% less code duplication; 100K+ search records; three CMS backends" />
+
+## 03 / Architecture case studies
+
+<details open><summary><b>Multi-CMS and resilient web delivery | PG&amp;E</b></summary>
+
+- Designed a CMS-independent content layer supporting three interchangeable backends.
+- Integrated GitHub GraphQL APIs for content change history and contributor metadata.
+- Built an Astro fallback website with deployment-time traffic routing.
+- Developed custom Copilot skills for component and function boilerplate.
+
+</details>
+<details><summary><b>Cloud-native commerce | Ryerson</b></summary>
+
+- Built Gatsby/React commerce workflows and Contentful integrations.
+- Migrated billing and payment APIs from Azure to AWS Lambda.
+- Published a versioned React/TypeScript component library with Bit.dev, reducing code duplication by 50%.
+
+</details>
+<details><summary><b>Intelligent address search | PG&amp;E</b></summary>
+
+- Built Python/FastAPI and Elasticsearch fuzzy search across 100K+ records.
+- Used a 300 ms debounce and three-character search threshold.
+- Integrated Esri ArcGIS and established accessibility and testing standards.
+
+</details>
+
+## 04 / Technology inventory
+
+> Engineering toolkit organized by architectural layer.
+
+### 04.01 / Programming languages
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+### 04.02 / Frontend engineering
+
+![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![React Context](https://img.shields.io/badge/React%20Context-087EA4?style=for-the-badge&logo=react&logoColor=white)
+![Preact](https://img.shields.io/badge/Preact-673AB8?style=for-the-badge&logo=preact&logoColor=white)
+![Gatsby](https://img.shields.io/badge/Gatsby-663399?style=for-the-badge&logo=gatsby&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![AngularJS](https://img.shields.io/badge/AngularJS-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+### 04.03 / Backend & APIs
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-478A20?style=for-the-badge&logo=springboot&logoColor=white)
+![Ruby on Rails](https://img.shields.io/badge/Ruby%20on%20Rails-D30001?style=for-the-badge&logo=rubyonrails&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-475569?style=for-the-badge)
+![Swagger / OpenAPI](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-547D13?style=for-the-badge&logo=swagger&logoColor=white)
+
+### 04.04 / Cloud & DevOps
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
+![Serverless Framework](https://img.shields.io/badge/Serverless%20Framework-FD5750?style=for-the-badge&logo=serverless&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-475569?style=for-the-badge)
+
+### 04.05 / Databases & search
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge&logo=typeorm&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![ActiveRecord](https://img.shields.io/badge/ActiveRecord-CC0000?style=for-the-badge)
+
+### 04.06 / AI-assisted engineering
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-8957E5?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Custom AI Skills](https://img.shields.io/badge/Custom%20AI%20Skills-7C3AED?style=for-the-badge)
+
+### 04.07 / AI knowledge & learning
+
+![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-7655C5?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-2563EB?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0891B2?style=for-the-badge)
+
+### 04.08 / Testing & engineering quality
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-34852B?style=for-the-badge&logo=selenium&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+![Capybara](https://img.shields.io/badge/Capybara-475569?style=for-the-badge)
+![Accessibility](https://img.shields.io/badge/Accessibility-475569?style=for-the-badge)
+![Unit Testing](https://img.shields.io/badge/Unit%20Testing-475569?style=for-the-badge)
+![Regression Testing](https://img.shields.io/badge/Regression%20Testing-475569?style=for-the-badge)
+![Performance Optimization](https://img.shields.io/badge/Performance%20Optimization-475569?style=for-the-badge)
+
+### 04.09 / CMS & integrations
+
+![Contentful](https://img.shields.io/badge/Contentful-2478CC?style=for-the-badge&logo=contentful&logoColor=white)
+![Decap CMS](https://img.shields.io/badge/Decap%20CMS-147EFB?style=for-the-badge&logo=decapcms&logoColor=white)
+![Hugo](https://img.shields.io/badge/Hugo-FF4088?style=for-the-badge&logo=hugo&logoColor=white)
+![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
+![SendGrid](https://img.shields.io/badge/SendGrid-1A82E2?style=for-the-badge)
+![Bit.dev](https://img.shields.io/badge/Bit.dev-5932EA?style=for-the-badge&logo=bit&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+
+### 04.10 / Architecture & leadership
+
+![Microservices](https://img.shields.io/badge/Microservices-164E63?style=for-the-badge)
+![Serverless](https://img.shields.io/badge/Serverless-164E63?style=for-the-badge)
+![MVC](https://img.shields.io/badge/MVC-164E63?style=for-the-badge)
+![SSG](https://img.shields.io/badge/SSG-164E63?style=for-the-badge)
+![System Design](https://img.shields.io/badge/System%20Design-164E63?style=for-the-badge)
+![Technical Leadership](https://img.shields.io/badge/Technical%20Leadership-164E63?style=for-the-badge)
+![Mentorship](https://img.shields.io/badge/Mentorship-164E63?style=for-the-badge)
+![Agile / Scrum](https://img.shields.io/badge/Agile%20%2F%20Scrum-164E63?style=for-the-badge)
+![Production Operations](https://img.shields.io/badge/Production%20Operations-164E63?style=for-the-badge)
+
+*GitHub Copilot Certified. AI knowledge badges are distinct from hands-on project experience.*
+
+## 05 / Career timeline
+
+| Period | Role | Engagements |
+|---|---|---|
+| 2023–Present | Digital Engineering Lead Engineer · NTT DATA | PG&E, GIA |
+| 2019–2022 | Senior Developer II · Nexient | Ryerson, PG&E, Bill.com |
+| 2015–2018 | Software Engineer · USM Business System | Rails modernization, full-stack development |
+
+## 06 / Portfolio roadmap
+
+Independent demonstration projects planned: multi-CMS adapters, serverless microservices, accessible React components, RAG document search and AI agent orchestration. These are proposed projects, not claims of published repositories.
+
+## 07 / Contribution activity
+
+<!-- After the snake workflow succeeds, remove the comment markers around the following image. -->
+<!-- <img src="https://raw.githubusercontent.com/mayank221189/mayank221189/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution history" width="100%" /> -->
+
+---
+<p align="center">BUILD · DESIGN · MENTOR · IMPROVE</p>
