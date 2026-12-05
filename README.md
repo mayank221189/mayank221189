@@ -1,16 +1,18 @@
-<p align="center"><img src="/assets/header.svg" alt="Mayank Patel — Digital Engineering Lead" width="100%" /></p>
+<p align="center"><img src="./assets/header.svg" alt="Mayank Patel — Digital Engineering Lead" width="100%" /></p>
 <p align="center"><img src="https://github.com/mayank221189.png?size=160" width="110" alt="Profile photo" /></p>
-<p align="center"><a href="https://github.com/mayank221189">GitHub</a> · <a href="mailto:mayank221189@outlook.com">Email</a> · GitHub Copilot Certified</p>
+<p align="center"><a href="https://github.com/mayank221189">GitHub</a> · <a href="mailto:mayank221189@outlook.com">Email</a> · <a href="https://learn.microsoft.com/en-us/users/mayankpatel-6551/credentials/f776a6d85e24892a">GitHub Copilot Certified</a></p>
+
+<p align="center"><a href="#01--engineering-brief">Overview</a> · <a href="#03--architecture-case-studies">Case studies</a> · <a href="#04--technology-inventory">Tech stack</a> · <a href="#06--public-projects">Projects</a> · <a href="#07--contribution-activity">Activity</a></p>
 
 ## 01 / Engineering brief
 
 I build and modernize enterprise web applications, with 11+ years of experience across frontend, backend and cloud development. My work includes reusable component architecture, CMS integrations, serverless APIs and technical leadership. I also develop custom GitHub Copilot skills to help engineers generate consistent boilerplate code.
 
-<p align="center"><img src="assets/architecture.svg" width="100%" alt="Conceptual engineering capability map" /></p>
+<p align="center"><img src="./assets/architecture.svg" width="100%" alt="Conceptual engineering capability map" /></p>
 
 ## 02 / Engineering impact
 
-<img src="/assets/impact.svg" width="100%" alt="11+ years; 50% less code duplication; 100K+ search records; three CMS backends" />
+<img src="./assets/impact.svg" width="100%" alt="11+ years; 50% less code duplication; 100K+ search records; three CMS backends" />
 
 ## 03 / Architecture case studies
 
@@ -41,7 +43,7 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 
 > Engineering toolkit organized by architectural layer.
 
-### 04.01 / Programming languages
+<details open><summary><b>Programming languages</b></summary>
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white)
@@ -52,7 +54,9 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
-### 04.02 / Frontend engineering
+</details>
+
+<details open><summary><b>Frontend engineering</b></summary>
 
 ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
@@ -64,7 +68,9 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 ![Material UI](https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### 04.03 / Backend & APIs
+</details>
+
+<details open><summary><b>Backend & APIs</b></summary>
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -74,7 +80,9 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-475569?style=for-the-badge)
 ![Swagger / OpenAPI](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-547D13?style=for-the-badge&logo=swagger&logoColor=white)
 
-### 04.04 / Cloud & DevOps
+</details>
+
+<details><summary><b>Cloud & DevOps</b></summary>
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge)
@@ -87,7 +95,9 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 ![Serverless Framework](https://img.shields.io/badge/Serverless%20Framework-FD5750?style=for-the-badge&logo=serverless&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-475569?style=for-the-badge)
 
-### 04.05 / Databases & search
+</details>
+
+<details><summary><b>Databases & search</b></summary>
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -98,19 +108,25 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 ![ActiveRecord](https://img.shields.io/badge/ActiveRecord-CC0000?style=for-the-badge)
 
-### 04.06 / AI-assisted engineering
+</details>
+
+<details><summary><b>AI-assisted engineering</b></summary>
 
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-8957E5?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ![Custom AI Skills](https://img.shields.io/badge/Custom%20AI%20Skills-7C3AED?style=for-the-badge)
 
-### 04.07 / AI knowledge & learning
+</details>
+
+<details><summary><b>AI knowledge & learning</b></summary>
 
 ![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-7655C5?style=for-the-badge)
 ![LLMs](https://img.shields.io/badge/LLMs-2563EB?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-0891B2?style=for-the-badge)
 
-### 04.08 / Testing & engineering quality
+</details>
+
+<details><summary><b>Testing & engineering quality</b></summary>
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white)
@@ -122,7 +138,9 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 ![Regression Testing](https://img.shields.io/badge/Regression%20Testing-475569?style=for-the-badge)
 ![Performance Optimization](https://img.shields.io/badge/Performance%20Optimization-475569?style=for-the-badge)
 
-### 04.09 / CMS & integrations
+</details>
+
+<details><summary><b>CMS & integrations</b></summary>
 
 ![Contentful](https://img.shields.io/badge/Contentful-2478CC?style=for-the-badge&logo=contentful&logoColor=white)
 ![Decap CMS](https://img.shields.io/badge/Decap%20CMS-147EFB?style=for-the-badge&logo=decapcms&logoColor=white)
@@ -134,7 +152,9 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
-### 04.10 / Architecture & leadership
+</details>
+
+<details><summary><b>Architecture & leadership</b></summary>
 
 ![Microservices](https://img.shields.io/badge/Microservices-164E63?style=for-the-badge)
 ![Serverless](https://img.shields.io/badge/Serverless-164E63?style=for-the-badge)
@@ -146,6 +166,8 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 ![Agile / Scrum](https://img.shields.io/badge/Agile%20%2F%20Scrum-164E63?style=for-the-badge)
 ![Production Operations](https://img.shields.io/badge/Production%20Operations-164E63?style=for-the-badge)
 
+</details>
+
 *GitHub Copilot Certified. AI knowledge badges are distinct from hands-on project experience.*
 
 ## 05 / Career timeline
@@ -156,14 +178,29 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 | 2019–2022 | Senior Developer II · Nexient | Ryerson, PG&E, Bill.com |
 | 2015–2018 | Software Engineer · USM Business System | Rails modernization, full-stack development |
 
-## 06 / Portfolio roadmap
+## 06 / Public projects
+
+| Repository | Focus |
+|---|---|
+| [simple-RAG](https://github.com/mayank221189/simple-RAG) | RAG learning project |
+| [DocuChatBot](https://github.com/mayank221189/DocuChatBot) | Python project |
+| [task-management-with-fastAPI](https://github.com/mayank221189/task-management-with-fastAPI) | FastAPI API design |
+| [hugo-netlify-cms](https://github.com/mayank221189/hugo-netlify-cms) | CMS exploration |
+
+<details><summary><b>Explore my portfolio roadmap</b></summary>
+
+
 
 Independent demonstration projects planned: multi-CMS adapters, serverless microservices, accessible React components, RAG document search and AI agent orchestration. These are proposed projects, not claims of published repositories.
 
+</details>
+
 ## 07 / Contribution activity
 
-<!-- After the snake workflow succeeds, remove the comment markers around the following image. -->
-<!-- <img src="https://raw.githubusercontent.com/mayank221189/mayank221189/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution history" width="100%" /> -->
+[Explore my GitHub activity](https://github.com/mayank221189?tab=overview) · [Browse repositories](https://github.com/mayank221189?tab=repositories)
+
+
+<img src="https://raw.githubusercontent.com/mayank221189/mayank221189/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution history" width="100%" />
 
 ---
 <p align="center">BUILD · DESIGN · MENTOR · IMPROVE</p>
