@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.svg" alt="Mayank Patel — Digital Engineering Lead" width="100%" /></p>
+<p align="center"><img src="/assets/header.svg" alt="Mayank Patel — Digital Engineering Lead" width="100%" /></p>
 <p align="center"><img src="https://github.com/mayank221189.png?size=160" width="110" alt="Profile photo" /></p>
 <p align="center"><a href="https://github.com/mayank221189">GitHub</a> · <a href="mailto:mayank221189@outlook.com">Email</a> · GitHub Copilot Certified</p>
 
@@ -10,7 +10,7 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 
 ## 02 / Engineering impact
 
-<img src="assets/impact.svg" width="100%" alt="11+ years; 50% less code duplication; 100K+ search records; three CMS backends" />
+<img src="/assets/impact.svg" width="100%" alt="11+ years; 50% less code duplication; 100K+ search records; three CMS backends" />
 
 ## 03 / Architecture case studies
 
