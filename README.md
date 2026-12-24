@@ -1,20 +1,36 @@
 <p align="center"><img src="./assets/header.svg" alt="Mayank Patel — Digital Engineering Lead" width="100%" /></p>
-<p align="center"><img src="https://github.com/mayank221189.png?size=160" width="110" alt="Profile photo" /></p>
-<p align="center"><a href="https://github.com/mayank221189">GitHub</a> · <a href="mailto:mayank221189@outlook.com">Email</a> · Detroit, Michigan · <a href="https://learn.microsoft.com/en-us/users/mayankpatel-6551/credentials/f776a6d85e24892a">GitHub Copilot Certified</a></p>
+<p align="center">
+  <a href="https://github.com/mayank221189"><img src="https://img.shields.io/badge/GitHub-mayank221189-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:mayank221189@outlook.com"><img src="https://img.shields.io/badge/Email-mayank221189%40outlook.com-0A66C2?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
+  <a href="https://learn.microsoft.com/en-us/users/mayankpatel-6551/credentials/f776a6d85e24892a"><img src="https://img.shields.io/badge/GitHub-Copilot%20Certified-8957E5?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot Certified" /></a>
+</p>
 
 <p align="center"><a href="#01--engineering-brief">Overview</a> · <a href="#03--architecture-case-studies">Case studies</a> · <a href="#04--technology-inventory">Tech stack</a> · <a href="#07--public-projects">Projects</a> · <a href="#08--contribution-activity">Activity</a></p>
 
 ## 01 / Engineering brief
 
-I build and modernize enterprise applications across FinTech, e-commerce and energy domains, with 11+ years of experience in React, TypeScript, Node.js, Python and AWS serverless architecture. I combine hands-on full-stack engineering with technical leadership, system design, team mentorship and production operations. I also develop custom GitHub Copilot skills and AI-assisted workflows that help engineering teams standardize delivery and improve productivity.
+**Digital Engineering Lead** and **Senior Full Stack Engineer** based in Detroit, Michigan.
+
+I build and modernize enterprise applications across FinTech, e-commerce and energy domains. My work spans React and TypeScript frontends, Node.js and Python services, GraphQL APIs, cloud platforms and resilient architecture. I pair hands-on delivery with technical leadership, system design, team mentorship and production operations.
+
+```text
+11+ years  |  Full-stack delivery  |  Cloud modernization
+Team leadership  |  AI-assisted engineering  |  Technical mentorship
+```
 
 <p align="center"><img src="./assets/architecture.svg" width="100%" alt="Conceptual engineering capability map" /></p>
 
 ## 02 / Engineering impact
 
-<img src="./assets/impact.svg" width="100%" alt="11+ years; 50% less code duplication; 100K+ search records; three CMS backends" />
+<img src="./assets/impact.svg" width="100%" alt="11+ years experience, 60% faster pages, 30% lower infrastructure cost, 50% less code duplication, 80% code coverage and 95% defect resolution" />
 
 ## 03 / Architecture case studies
+
+| Domain | Outcome |
+|---|---|
+| Multi-CMS web delivery | Independent content workflows and resilient fallback delivery |
+| Cloud-native commerce | 60% faster pages and 30% lower infrastructure cost |
+| Address search | Sub-second search across 100K+ records |
 
 <details open><summary><b>Multi-CMS and resilient web delivery | PG&amp;E</b></summary>
 
@@ -178,11 +194,11 @@ I build and modernize enterprise applications across FinTech, e-commerce and ene
 
 ## 05 / Career timeline
 
-| Period | Role | Engagements |
+| Period | Role | Organization |
 |---|---|---|
-| 2023–Present | Digital Engineering Lead Engineer · NTT DATA | PG&E, GIA |
-| 2019–2022 | Senior Developer II · Nexient | Ryerson, PG&E, Bill.com |
-| 2015–2018 | Software Engineer · USM Business System | Rails modernization, full-stack development |
+| **2023–Present** | Digital Engineering Lead Engineer | NTT DATA · PG&E, GIA |
+| **2019–2022** | Senior Developer II | Nexient · Ryerson, PG&E, Bill.com |
+| **2015–2018** | Software Engineer | USM Business System |
 
 ## 06 / Education
 
@@ -216,4 +232,4 @@ Independent demonstration projects planned: multi-CMS adapters, serverless micro
 <img src="https://raw.githubusercontent.com/mayank221189/mayank221189/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution history" width="100%" />
 
 ---
-<p align="center">BUILD · DESIGN · MENTOR · IMPROVE</p>
+<p align="center"><b>BUILD</b> · <b>DESIGN</b> · <b>MENTOR</b> · <b>IMPROVE</b></p>
