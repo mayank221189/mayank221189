@@ -1,12 +1,12 @@
 <p align="center"><img src="./assets/header.svg" alt="Mayank Patel — Digital Engineering Lead" width="100%" /></p>
 <p align="center"><img src="https://github.com/mayank221189.png?size=160" width="110" alt="Profile photo" /></p>
-<p align="center"><a href="https://github.com/mayank221189">GitHub</a> · <a href="mailto:mayank221189@outlook.com">Email</a> · <a href="https://learn.microsoft.com/en-us/users/mayankpatel-6551/credentials/f776a6d85e24892a">GitHub Copilot Certified</a></p>
+<p align="center"><a href="https://github.com/mayank221189">GitHub</a> · <a href="mailto:mayank221189@outlook.com">Email</a> · Detroit, Michigan · <a href="https://learn.microsoft.com/en-us/users/mayankpatel-6551/credentials/f776a6d85e24892a">GitHub Copilot Certified</a></p>
 
-<p align="center"><a href="#01--engineering-brief">Overview</a> · <a href="#03--architecture-case-studies">Case studies</a> · <a href="#04--technology-inventory">Tech stack</a> · <a href="#06--public-projects">Projects</a> · <a href="#07--contribution-activity">Activity</a></p>
+<p align="center"><a href="#01--engineering-brief">Overview</a> · <a href="#03--architecture-case-studies">Case studies</a> · <a href="#04--technology-inventory">Tech stack</a> · <a href="#07--public-projects">Projects</a> · <a href="#08--contribution-activity">Activity</a></p>
 
 ## 01 / Engineering brief
 
-I build and modernize enterprise web applications, with 11+ years of experience across frontend, backend and cloud development. My work includes reusable component architecture, CMS integrations, serverless APIs and technical leadership. I also develop custom GitHub Copilot skills to help engineers generate consistent boilerplate code.
+I build and modernize enterprise applications across FinTech, e-commerce and energy domains, with 11+ years of experience in React, TypeScript, Node.js, Python and AWS serverless architecture. I combine hands-on full-stack engineering with technical leadership, system design, team mentorship and production operations. I also develop custom GitHub Copilot skills and AI-assisted workflows that help engineering teams standardize delivery and improve productivity.
 
 <p align="center"><img src="./assets/architecture.svg" width="100%" alt="Conceptual engineering capability map" /></p>
 
@@ -21,13 +21,16 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 - Designed a CMS-independent content layer supporting three interchangeable backends.
 - Integrated GitHub GraphQL APIs for content change history and contributor metadata.
 - Built an Astro fallback website with deployment-time traffic routing.
-- Developed custom Copilot skills for component and function boilerplate.
+- Led and mentored a seven-member engineering team across architecture, sprint planning and implementation.
+- Built custom Copilot skills that save approximately 30 developer hours per sprint.
+- Established SonarQube and review standards, achieving 80% code coverage and 95% defect resolution.
 
 </details>
 <details><summary><b>Cloud-native commerce | Ryerson</b></summary>
 
 - Built Gatsby/React commerce workflows and Contentful integrations.
 - Migrated billing and payment APIs from Azure to AWS Lambda.
+- Reduced monthly infrastructure costs by 30% and improved page-load performance by 60%.
 - Published a versioned React/TypeScript component library with Bit.dev, reducing code duplication by 50%.
 
 </details>
@@ -123,6 +126,9 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-7655C5?style=for-the-badge)
 ![LLMs](https://img.shields.io/badge/LLMs-2563EB?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-0891B2?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-475569?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-475569?style=for-the-badge)
 
 </details>
 
@@ -178,7 +184,14 @@ I build and modernize enterprise web applications, with 11+ years of experience 
 | 2019–2022 | Senior Developer II · Nexient | Ryerson, PG&E, Bill.com |
 | 2015–2018 | Software Engineer · USM Business System | Rails modernization, full-stack development |
 
-## 06 / Public projects
+## 06 / Education
+
+| Degree | Institution | Period |
+|---|---|---|
+| M.S. in Computer Science | Lamar University, Beaumont, TX | 2014–2015 |
+| B.E. in Computer Engineering | University of Pune (SPPU) | 2008–2012 |
+
+## 07 / Public projects
 
 | Repository | Focus |
 |---|---|
@@ -195,7 +208,7 @@ Independent demonstration projects planned: multi-CMS adapters, serverless micro
 
 </details>
 
-## 07 / Contribution activity
+## 08 / Contribution activity
 
 [Explore my GitHub activity](https://github.com/mayank221189?tab=overview) · [Browse repositories](https://github.com/mayank221189?tab=repositories)
 
